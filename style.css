@@ -1,0 +1,49 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-100 text-slate-900 font-vazir;
+    direction: rtl;
+  }
+  
+  input, select, textarea {
+    @apply text-slate-900 bg-white !important;
+  }
+  
+  input:focus, select:focus, textarea:focus {
+    @apply bg-slate-50 !important;
+  }
+
+  ::placeholder {
+    @apply text-slate-400 opacity-100 !important;
+  }
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* 
+   برای استفاده آفلاین: 
+   ۱. پوشه ای به نام public در ریشه پروژه بسازید.
+   ۲. داخل آن پوشه ای به نام fonts بسازید.
+   ۳. فایل Vazirmatn-Regular.woff2 را آنجا کپی کنید.
+*/
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
